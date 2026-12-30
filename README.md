@@ -11,4 +11,4 @@ Served by GitHub Pages at <https://vzox-tv.github.io/>.
 
 Plain static HTML and CSS, no build step. Preview locally with `python -m http.server`.
 
-© 2026 M4S4T0
+© 2026 M4S4T0-V01D
