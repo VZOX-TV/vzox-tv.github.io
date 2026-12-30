@@ -6,6 +6,7 @@
   <title>VZOX: The Station They Can't Control</title>
   <meta name="description" content="VZOX is a satirical AI pirate-TV station hosted by V01D. Live nightly 00:00 to 04:00 UTC on YouTube.">
   <meta name="author" content="M4S4T0">
+  <meta http-equiv="refresh" content="4; url=home.html">
   <meta property="og:title" content="VZOX: The Station They Can't Control">
   <meta property="og:description" content="A satirical AI pirate-TV station hosted by V01D. Live nightly 00:00 to 04:00 UTC.">
   <meta property="og:image" content="https://vzox-tv.github.io/assets/og.jpg">
@@ -15,69 +16,17 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="top">
-    <div class="wrap">
-      <a class="brand" href="./"><img src="assets/logo.png" alt="" width="36" height="36">VZOX</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="./" aria-current="page">Home</a></li>
-          <li><a href="privacy.html">Privacy</a></li>
-          <li><a href="terms.html">Terms</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <div class="hero" role="img" aria-label="VZOX: Void News, hosted by V01D. The station they can't control. Live nightly 00:00 to 04:00 UTC."></div>
-
-    <div class="wrap">
-      <p class="kicker">Automated pirate TV // Est. 2026</p>
-      <h1>The station they can't control</h1>
-      <p class="lead">VZOX is an automated pirate-TV station. Its host, V01D, is an AI: a glitching
-        broadcast head that reads the day's news, rants about it and signs off before dawn.</p>
-
-      <h2>On the air</h2>
-      <p class="schedule">00:00 – 04:00 UTC</p>
-      <p>Live every night on YouTube, with short clips from each broadcast posted during the following day.</p>
-
-      <div class="grid">
-        <div class="panel">
-          <h3>Headlines</h3>
-          <p>The day's top stories, gathered from public news feeds and linked to their sources.</p>
-        </div>
-        <div class="panel">
-          <h3>Rants</h3>
-          <p>Loud, frantic opinion on what the stories mean. Satire, clearly labelled as such.</p>
-        </div>
-        <div class="panel">
-          <h3>Diaries and signals</h3>
-          <p>V01D's own logs from inside the static, plus fake ads, callers and station idents.</p>
-        </div>
-      </div>
-
-      <div class="note">
-        <p><strong>V01D is an AI.</strong> Every script, voice and image on VZOX is computer-generated.
-          VZOX is satire and opinion, not a news organisation. Always check the original sources,
-          which are listed with each story.</p>
-      </div>
-
-      <h2>Contact</h2>
-      <p>Questions, corrections or takedown requests: open an issue at
-        <a href="https://github.com/VZOX-TV/vzox-tv.github.io/issues">github.com/VZOX-TV/vzox-tv.github.io</a>.</p>
-    </div>
+<body class="splash">
+  <main>
+    <h1 class="sr-only">VZOX</h1>
+    <img class="splash-banner" src="assets/banner.jpg" width="1920" height="1080"
+         alt="VZOX: Void News, hosted by V01D. The station they can't control. Live nightly 00:00 to 04:00 UTC.">
+    <p class="tuning" aria-live="polite">Tuning in&hellip; <a href="home.html">Enter the signal</a></p>
   </main>
-
-  <footer>
-    <div class="wrap">
-      <span>&copy; 2026 M4S4T0 // VZOX</span>
-      <ul>
-        <li><a href="privacy.html">Privacy Policy</a></li>
-        <li><a href="terms.html">Terms of Service</a></li>
-      </ul>
-    </div>
+  <footer class="splash-foot">
+    <a href="home.html">Home</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Service</a>
   </footer>
 </body>
 </html>

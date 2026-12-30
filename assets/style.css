@@ -185,8 +185,56 @@ footer {
 footer .wrap { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
 footer ul { display: flex; gap: 1.2rem; list-style: none; margin: 0; padding: 0; }
 
+.sr-only {
+  position: absolute;
+  width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
+
+/* Splash page: full-window banner, then a redirect to home.html. */
+
+body.splash { justify-content: center; align-items: center; overflow: hidden; }
+.splash main { flex: 0 1 auto; display: flex; flex-direction: column; align-items: center; width: 100%; }
+.splash-banner {
+  display: block;
+  width: 100vw;
+  height: auto;
+  max-height: calc(100vh - 7rem);
+  object-fit: contain;
+}
+.tuning {
+  margin: .6rem 0 0;
+  font: 600 .85rem/1.4 var(--display);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  text-align: center;
+}
+.tuning a { color: var(--magenta); margin-left: .6rem; }
+.splash-foot {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0;
+  padding: .8rem;
+  border-top: 0;
+  display: flex;
+  justify-content: center;
+  gap: 1.4rem;
+  font-size: .85rem;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   .brand:hover { animation: glitch .35s steps(2) 2; }
+  .splash-banner { animation: flicker 1.2s steps(1) 1; }
+  .tuning { animation: blink 1s steps(2) infinite; }
+}
+@keyframes flicker {
+  0%, 20%, 40% { opacity: 0; }
+  10%, 30%, 55%, 100% { opacity: 1; }
+}
+@keyframes blink {
+  50% { opacity: .55; }
 }
 @keyframes glitch {
   0% { text-shadow: -3px 0 var(--magenta), 3px 0 var(--cyan); }
